@@ -45,17 +45,6 @@ Keep your key in the process environment. The only setting in `appsettings.json`
 
 Each API request sends the current conversation to OpenAI with `store: false`. Sunder keeps messages and tool results in memory until exit. Demo Mode uses a scripted reply and the same local timer and app approval path.
 
-## Teach it in an hour
-
-| Time | Walkthrough |
-| --- | --- |
-| 0–10 min | Run Demo Mode and try chat, Markdown, and Stop. |
-| 10–30 min | Follow [ResponsesBackend.cs](WPFRobot/Chat/ResponsesBackend.cs) from the JSON POST to the text deltas and completed response. |
-| 30–50 min | Follow [ChatSession.cs](WPFRobot/Chat/ChatSession.cs) and [DesktopTools.cs](WPFRobot/Chat/DesktopTools.cs) from a `function_call` through validation and local execution to `function_call_output` with the original `call_id`. |
-| 50–60 min | Compare the timer’s immediate “started” result with its later local alert. Confirm and cancel an app launch and inspect the different replies. |
-
-When a reply stops after a tool round, **Retry reply** continues from the recorded results with tool calling disabled for that retry. To request a new action, send a new message. See the [OpenAI streaming guide](https://developers.openai.com/api/docs/guides/streaming-responses) and [function calling guide](https://developers.openai.com/api/docs/guides/function-calling).
-
 ## Package Windows releases
 
 From the repository root, run the PowerShell script to create both self-contained ZIPs:
