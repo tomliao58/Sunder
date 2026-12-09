@@ -2,7 +2,11 @@
 
 ![Sunder raises its hand, salutes, and returns to its standing pose after a double-click](docs/sunder-salute.gif)
 
-Sunder is the desktop robot from Udemy Course-01. Click the floating character to open a chat, watch a C# reply arrive, and let Sunder set a local reminder or open a Windows app with your approval. The project uses .NET 10 WPF, `HttpClient`, and `System.Text.Json`.
+Sunder is a floating Windows desktop robot based on the bot from [Learn C# Basics by Building Your Own Bot (ChatGPT enabled)](https://www.udemy.com/course/learn-csharp-basics-by-building-your-own-bot/).
+
+The original course project used .NET 6 and the OpenAI Chat Completions API. This repository contains the refactored version for .NET 10 WPF, which uses the OpenAI Responses API through `HttpClient` and `System.Text.Json`.
+
+Click the floating character to open chat, watch a reply stream in, set a local reminder, or open a Windows app with your approval.
 
 ## Run on Windows
 
