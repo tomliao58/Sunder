@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Sunder",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "Build Sunder",
+      "program": "${workspaceFolder}/WPFRobot/bin/Debug/net10.0-windows/WPFRobot.dll",
+      "cwd": "${workspaceFolder}/WPFRobot"
+    },
+    {
+      "name": "Sunder (Demo Mode)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "Build Sunder",
+      "program": "${workspaceFolder}/WPFRobot/bin/Debug/net10.0-windows/WPFRobot.dll",
+      "cwd": "${workspaceFolder}/WPFRobot",
+      "args": ["--demo"]
+    }
+  ]
+}

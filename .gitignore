@@ -1,0 +1,30 @@
+# Visual Studio and local editor state
+.vs/
+*.user
+*.suo
+*.rsuser
+*.userosscache
+*.sln.docstates
+/.vscode/*.local.json
+
+# .NET build, test, and publish output
+[Bb]in/
+[Oo]bj/
+[Tt]est[Rr]esults/
+/artifacts/
+*.pubxml
+*.publishsettings
+*.zip
+
+# Local settings, secrets, and signing material
+.env
+.env.*
+appsettings.local.json
+appsettings.*.local.json
+*.pfx
+*.p12
+*.snk
+
+# Unused legacy artwork
+/WPFRobot/Images/Sunder_old.png
+/WPFRobot/Images/Sunder_angry.png
